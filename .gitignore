@@ -1,0 +1,25 @@
+# Ignore virtual envs and IDE
+.venv/
+venv/
+.idea/
+*.iml
+# Python
+__pycache__/
+*.pyc
+# Ignore large archives and local JDK/Gradle binaries
+*.zip
+openjdk-11.zip
+jdk-11.0.2/
+WOMEN'S SAFETY APP/android/gradle-8.0-bin.zip
+# Models and datasets
+models/
+*.h5
+*.pt
+*.ckpt
+*.joblib
+# Logs
+*.log
+# OS files
+Thumbs.db
+.DS_Store
+
